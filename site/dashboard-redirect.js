@@ -8,7 +8,8 @@
     if (target.protocol !== 'https:' || target.username || target.password || target.pathname !== '/' || target.search || target.hash) {
       throw new Error('apiBase must be an HTTPS origin without a path.');
     }
-    target.pathname = '/dashboard';
+    target.pathname = '/dashboard.html';
+    target.hash = window.location.hash;
     const link = document.getElementById('dashboard-link');
     link.href = target.href;
     link.hidden = false;

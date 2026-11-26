@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: nekery-bot
+    runtime: python
+    rootDir: server
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 30
+    healthCheckPath: /healthz
+    envVars:
+      - key: PUBLIC_BASE_URL
+        value: https://nekery-bot.onrender.com
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DISCORD_CLIENT_SECRET
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: OAUTH_TOKEN_ENCRYPTION_KEY
+        generateValue: true

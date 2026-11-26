@@ -20,7 +20,7 @@ SITE = Path(__file__).resolve().parents[1] / 'site'
 app = Flask(__name__, static_folder=None)
 CLIENT_ID = os.getenv('DISCORD_CLIENT_ID', '')
 CLIENT_SECRET = os.getenv('DISCORD_CLIENT_SECRET', '')
-BASE_URL = os.getenv('PUBLIC_BASE_URL', 'https://vivian.lat').rstrip('/')
+BASE_URL = os.getenv('PUBLIC_BASE_URL', 'https://nekery-bot.onrender.com').rstrip('/')
 COOKIE_SECURE = os.getenv('LOCAL_DEV') != '1'
 SESSION_TTL = 60 * 60 * 12
 PENDING_TTL = 600
@@ -249,8 +249,9 @@ def me():
         if row:
             result.update(xp=row[0], level=row[1], rank=row[2])
     except psycopg.Error:
-        app.logger.exception('Profile query failed')
-        return jsonify(error='Profile temporarily unavailable'), 503
+        # Discord identity is independent from the bot's optional XP table.
+        # Keep the real profile usable if that table has not been installed.
+        app.logger.warning('Optional XP profile data unavailable')
     response = jsonify(result)
     response.headers['Cache-Control'] = 'no-store'
     return response

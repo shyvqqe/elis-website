@@ -11,7 +11,7 @@
   memberInput.value = route?.[2] || query.get('member') || query.get('user') || '';
   const site = config.publicSiteUrl || 'https://vivian.lat';
   document.querySelectorAll('[data-home]').forEach(anchor => { anchor.href = site; });
-  document.getElementById('dashboard-home').href = route ? '/dashboard' : 'dashboard.html';
+  document.getElementById('dashboard-home').href = new URL('/server-settings.html', site).href;
   let pending = 0;
 
   function profilePath(guild, member) {
