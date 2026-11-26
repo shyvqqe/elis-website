@@ -282,8 +282,8 @@
   "Ввести демонстрационную команду": "Enter demo command",
   "Выполнить команду": "Run command",
   "Передвинуть границу сравнения": "Move comparison slider",
-  "Аватар zev1x": "zev1x avatar",
-  "Профиль zev1x в Discord": "zev1x Discord profile",
+  "Аватар youki": "youki avatar",
+  "Профиль youki в Discord": "youki Discord profile",
   "Vivian — Discord-бот": "Vivian — Discord bot",
   "Vivian: общение, модерация, музыка, активность и команды.": "Vivian: chat, moderation, music, activity and commands.",
   "Эффекты фона: выключены": "Background effects: off",
@@ -404,8 +404,8 @@
   "Вернуть участнику возможность писать.": "Allow a member to send messages again.",
   "Демонстрационный профиль": "Demo profile",
   "Список команд Vivian доступен в Discord через": "Vivian’s command list is available in Discord through",
-  "Как работают два языка?": "How do the two languages work?",
-  "Переключатель RU / EN переводит весь сайт. Ползунок в блоке модерации позволяет сравнить оба примера.": "The RU / EN switch translates the whole site. The slider in the moderation section lets you compare both examples.",
+  "Как работает переключение языка?": "How does language switching work?",
+  "Переключатель RU / EN / CS переключает язык сайта. Ползунок в блоке модерации сравнивает примеры на русском и английском.": "The RU / EN / CS switch changes the site language. The moderation slider compares the Russian and English examples.",
   "Два языка.": "Two languages.",
   "Один сценарий.": "One scenario.",
   ". На этой странице есть поиск по командам.": ". You can search commands on this page.",
@@ -423,12 +423,12 @@
   "Карточка профиля": "Profile card",
   "Показать карточку с сообщениями, уровнем и опытом.": "Show a card with messages, level and XP.",
   "Выбери категорию или введи команду. Доступно: /card, /mute, /play, /rank и другие команды.": "Choose a category or enter a command. Try /card, /mute, /play, /rank and more.",
-  "Страницы zev1x": "zev1x profiles",
-  "zev1x в X": "zev1x on X",
-  "zev1x в Spotify": "zev1x on Spotify",
-  "zev1x в Steam": "zev1x on Steam",
-  "zev1x в Twitch": "zev1x on Twitch",
-  "zev1x в GitHub": "zev1x on GitHub",
+  "Страницы youki": "youki profiles",
+  "youki в X": "youki on X",
+  "youki в Spotify": "youki on Spotify",
+  "youki в Steam": "youki on Steam",
+  "youki в Twitch": "youki on Twitch",
+  "youki в GitHub": "youki on GitHub",
   "Скоро": "Soon",
   "Модерация, живое общение, музыка и уровни. Дальше — друзья, стена и признания прямо внутри сервера.": "Moderation, live chat, music and levels. Next — friends, a wall and confessions right inside your server.",
   "ДОРОЖНАЯ КАРТА": "ROADMAP",
@@ -451,26 +451,119 @@
   "Напиши в поддержку": "Contact support",
   "— данные удалят. Самостоятельное удаление командой скоро.": "— we'll delete it. Self-service deletion by command is coming soon.",
   "Конфиденциальность": "Privacy",
-  "Условия": "Terms"
+  "Условия": "Terms",
+  "Личный кабинет": "Dashboard",
+  "Ночной стол": "Night table",
+  "Быстрые разделы Vivian": "Vivian shortcuts",
+  "Разделы демонстрации": "Demo navigation",
+  "VIVIAN / В DISCORD": "VIVIAN / ON DISCORD",
+  "Выбирай категорию или ищи по названию. Показываем по 10 команд на странице.": "Choose a category or search by name. We show 10 commands per page.",
+  "Страницы команд": "Command pages",
+  "НЕ ТОЛЬКО МОДЕРАЦИЯ": "MORE THAN MODERATION",
+  "01 / МУЗЫКА · DISCORD": "01 / MUSIC · DISCORD",
+  "Музыка в твоём войсе.": "Music in your voice channel.",
+  "Vivian умеет воспроизводить треки прямо в голосовом канале Discord. Используй": "Vivian can play tracks right in a Discord voice channel. Use",
+  "в чате сервера.": "in a server text channel.",
+  "Демонстрация музыкальной функции": "Music feature demo",
+  "Музыкальный модуль": "Music module",
+  "Воспроизведение доступно в Discord": "Playback is available in Discord",
+  "Управление музыкой в кабинете": "Music controls in your dashboard",
+  "Веб-управление находится в тестировании. Здесь нет имитации играющего трека.": "Web controls are being tested. This page does not simulate playback.",
+  "ВОПРОСЫ": "QUESTIONS",
+  "КОМАНДА": "TEAM",
+  "Мой кабинет ↗": "My dashboard ↗",
+  "VIVIAN / DISCORD BOT": "VIVIAN / DISCORD BOT",
+  "Vivian — руководство": "Vivian guide",
+  "← Vivian": "← Home",
+  "Начало работы.": "Getting started.",
+  "1. Добавить бота": "1. Add the bot",
+  "Используйте": "Use",
+  "официальную ссылку приглашения": "official invite link",
+  ". Выберите сервер, которым имеете право управлять, и проверьте запрашиваемые разрешения.": ". Choose a server you can manage and review the requested permissions.",
+  "2. Найти команды": "2. Find commands",
+  "В Discord введите": "In Discord, enter",
+  ". Большинство функций доступны через slash-команды. Для карточки участника —": ". Most features use slash commands. For a member card, use",
+  ", для активности —": ", and for activity, use",
+  "3. Музыка": "3. Music",
+  "Подключитесь к голосовому каналу и используйте": "Join a voice channel and use",
+  "или панель": "or the panel",
+  ", если они доступны в текущем развёртывании. Администратору не требуется самостоятельно устанавливать Lavalink для использования уже настроенного бота.": ", if available in the current deployment. Administrators do not need to install Lavalink to use the configured bot.",
+  "4. Приватные комнаты": "4. Private voice rooms",
+  "или": "or",
+  "в зависимости от прав и назначения. Не давайте боту больше разрешений, чем необходимо.": "depending on permissions and purpose. Give the bot no more permissions than it needs.",
+  "5. Социальные функции": "5. Social features",
+  "доступны согласно настройкам и текущему состоянию бота. Смотрите доступные подкоманды через подсказки Discord.": "depend on the bot's settings and current status. Use Discord's hints to see available subcommands.",
+  "6. Поддержка и данные": "6. Support and data",
+  "По вопросам доступа и удаления данных используйте": "For access or data deletion requests, contact",
+  "сервер поддержки": "the support server",
+  "и прочитайте": "and read",
+  "политику конфиденциальности": "the privacy policy",
+  "Выберите сервер, которым имеете право управлять, и проверьте запрашиваемые разрешения.": "Choose a server you can manage and review the requested permissions.",
+  "!play запрос": "!play track name",
+  "Ночной стол — Vivian": "Night table — Vivian",
+  "Главная": "Home",
+  "Мой кабинет": "My dashboard",
+  "Помощь": "Help",
+  "Интерактивный макет социальных функций Vivian. Эти примеры не связаны с Discord и не публикуются в боте.": "Interactive preview of Vivian's social features. These examples are not connected to Discord and are not published by the bot.",
+  "РЕЖИМ ДЕМОНСТРАЦИИ · Примеры, не реальные пользователи": "DEMO MODE · Examples, not real users",
+  "Разделы": "Sections",
+  "Стена": "Wall",
+  "Истории": "Stories",
+  "Друзья": "Friends",
+  "Лента сообщений участников с управляемой приватностью.": "A member post feed with privacy controls.",
+  "Пример записи": "Sample post",
+  "Демо-пример": "Demo sample",
+  "Сегодня на сервере тихо. Кто ещё здесь?": "It's quiet on the server today. Who's around?",
+  "Первый день на новом сервере.": "First day on a new server.",
+  "Хочу оставить тут что-нибудь приятное.": "I want to leave something nice here.",
+  "24-часовые истории — демонстрация визуального формата.": "24-hour stories — a preview of the visual format.",
+  "Ночной город и музыка.": "A night city and music.",
+  "Заходите в голосовой!": "Join us in voice chat!",
+  "Предпросмотр приглашений и списка друзей.": "A preview of friend requests and the friends list.",
+  "Приглашение ещё не отправлено.": "The request has not been sent.",
+  "Здесь будет список друзей.": "The friends list will appear here.",
+  "Vibecheck": "Mood check",
+  "Пример сводки настроения без анализа реальных сообщений.": "A sample mood summary, without analyzing real messages.",
+  "Сегодня: спокойный вечер.": "Today: a quiet evening.",
+  "Сервер полон идей.": "The server is full of ideas.",
+  "Демо · ничего не отправляется в Discord": "Demo · nothing is sent to Discord",
+  "Другой пример": "Another example",
+  "Вернуться к реальному профилю": "Return to your real profile",
+  "Настоящие данные появятся здесь только после внедрения отдельного API, проверки владельца, прав доступа и настроек приватности.": "Real data will appear here only after a separate API, ownership checks, access controls and privacy settings are in place.",
+  "Локальный пример · не связано с Discord": "Local sample · not connected to Discord"
 };
+  const czech = window.VivianCzech || {};
   const reverse = new Map(Object.entries(english).map(([ru, en]) => [en, ru]));
+  const czechReverse = new Map();
+  const ambiguousCzech = new Set();
+  for (const [ru, cs] of Object.entries(czech)) {
+    if (czechReverse.has(cs)) ambiguousCzech.add(cs);
+    else czechReverse.set(cs, ru);
+  }
+  for (const value of ambiguousCzech) czechReverse.delete(value);
+  for (const [cs, ru] of czechReverse) if (!reverse.has(cs)) reverse.set(cs, ru);
   const strings = [];
   const attributes = [];
   const knownNodes = new WeakSet();
   const knownAttributes = new WeakMap();
   const buttons = [...document.querySelectorAll('.language-switch [data-lang], #language-control [data-lang]')];
   const switches = [...document.querySelectorAll('.language-switch')];
-  const supported = ['ru', 'en'];
+  const supported = ['ru', 'en', 'cs'];
   const storageKey = 'vivian-language-v1';
   const title = document.title;
   const description = document.querySelector('meta[name="description"]');
   const descriptionText = description?.content || '';
+  const socialTitle = document.querySelector('meta[property="og:title"]');
+  const socialTitleText = socialTitle?.content || '';
+  const socialDescription = document.querySelector('meta[property="og:description"]');
+  const socialDescriptionText = socialDescription?.content || '';
+  const socialLocale = document.querySelector('meta[property="og:locale"]');
   let language = 'ru';
   let animationFrame = 0;
 
   function canonical(value) {
     const trimmed = value.trim();
-    if (Object.hasOwn(english, trimmed)) return trimmed;
+    if (Object.hasOwn(english, trimmed) || Object.hasOwn(czech, trimmed)) return trimmed;
     return reverse.get(trimmed) || null;
   }
 
@@ -504,6 +597,7 @@
 
   function t(value) {
     if (language === 'ru') return value;
+    if (language === 'cs') return czech[value] || value;
     return english[value] || value;
   }
 
@@ -520,6 +614,9 @@
     document.documentElement.dataset.language = language;
     document.title = t(title);
     if (description) description.content = t(descriptionText);
+    if (socialTitle) socialTitle.content = t(socialTitleText);
+    if (socialDescription) socialDescription.content = t(socialDescriptionText);
+    if (socialLocale) socialLocale.content = language === 'ru' ? 'ru_RU' : language === 'cs' ? 'cs_CZ' : 'en_US';
     for (const { node, key, leading, trailing } of strings) {
       if (node.isConnected) node.nodeValue = leading + t(key) + trailing;
     }
@@ -533,7 +630,7 @@
     }
     for (const control of switches) {
       control.dataset.language = language;
-      control.style.setProperty('--language-position', language === 'en' ? '1' : '0');
+      control.style.setProperty('--language-position', String(supported.indexOf(language)));
     }
     if (persist) {
       try { localStorage.setItem(storageKey, language); } catch {}
@@ -554,7 +651,11 @@
   for (const control of switches) control.addEventListener('keydown', event => {
     if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
     event.preventDefault();
-    const next = event.key === 'ArrowLeft' || event.key === 'Home' ? 'ru' : 'en';
+    const current = supported.indexOf(language);
+    const nextIndex = event.key === 'Home' ? 0
+      : event.key === 'End' ? supported.length - 1
+      : (current + (event.key === 'ArrowRight' ? 1 : -1) + supported.length) % supported.length;
+    const next = supported[nextIndex];
     apply(next);
     control.querySelector('[data-lang="' + next + '"]')?.focus();
   });

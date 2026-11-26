@@ -14,9 +14,9 @@
   let group = 'Все';
   let activeCommand = '';
   const examples = {
-    '/mute': '/mute @zev1x 10m', '/unmute': '/unmute @zev1x',
-    '/clear': '/clear 10', '/ban': '/ban @zev1x', '/kick': '/kick @zev1x',
-    '/slowmode': '/slowmode 5s', '/play': '/play Midnight City — M83', '/rank': '/rank @zev1x'
+    '/mute': '/mute @youki 10m', '/unmute': '/unmute @youki',
+    '/clear': '/clear 10', '/ban': '/ban @youki', '/kick': '/kick @youki',
+    '/slowmode': '/slowmode 5s', '/play': '/play Midnight City — M83', '/rank': '/rank @youki'
   };
 
   let page=1; const perPage=10;
@@ -50,7 +50,7 @@
     if (!value) return;
     activeCommand = value;
     const [command, ...args] = value.split(/\s+/);
-    const member = args.find(arg => arg.startsWith('@')) || '@zev1x';
+    const member = args.find(arg => arg.startsWith('@')) || '@youki';
     const timedArgument = args.find(arg => /^\d+(?:s|m|h|d|с|м|ч|д)$/i.test(arg));
     const numericSeconds = args.find(arg => /^\d+$/.test(arg));
     const duration = timedArgument || (command.toLowerCase() === '/slowmode' ? (numericSeconds ? `${Math.min(21600, Number(numericSeconds))}s` : tr('5 секунд')) : tr('10 минут'));
