@@ -88,7 +88,7 @@
     const result = document.createElement('div');
     result.className = 'terminal-output';
     const avatar = document.createElement('img');
-    avatar.src = 'vivian-avatar.png';
+    avatar.src = 'vivian-avatar.webp';
     avatar.alt = '';
     const detail = document.createElement('div');
     const name = document.createElement('strong');
@@ -165,7 +165,7 @@
   function updateDialogImage() {
     const target = document.getElementById('dialog-preview-image');
     const image = target?.tagName === 'IMG' ? target : target?.querySelector('img') || dialog?.querySelector('img');
-    if (image) image.src = window.VivianI18n?.language === 'en' ? 'moderation-en.svg' : 'moderation-ru.svg';
+    if (image) image.src = window.VivianI18n?.language === 'en' ? 'moderation-en.svg?v=2.0' : 'moderation-ru.svg?v=2.0';
   }
   openImage?.addEventListener('click', () => {
     if (!dialog) return;

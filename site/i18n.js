@@ -1,9 +1,9 @@
 (() => {
   'use strict';
   const english = {
-  "ТВОЙ СЕРВЕР. ТВОИ ЛЮДИ. VIVIAN.": "YOUR SERVER. YOUR PEOPLE. VIVIAN.",
+  "У СЕРВЕРА ЕСТЬ ХАРАКТЕР. VIVIAN.": "YOUR SERVER HAS CHARACTER. VIVIAN.",
   "У сервера": "Your server",
-  "есть характер.": "has character.",
+  "есть характер.": "has its own character.",
   "Vivian помогает поддерживать порядок, собирать людей в голосовых каналах и делать общение живее — прямо внутри Discord.": "Vivian helps keep things organized, bring people together in voice channels, and make conversations feel alive — all inside Discord.",
   "Добавить Vivian в Discord": "Add Vivian to Discord",
   "Открыть Control Center": "Open Control Center",
@@ -418,6 +418,8 @@
   "Карточка Vivian: сообщения, уровень и опыт": "Vivian’s card: messages, level and XP",
   "Пример карточки Vivian": "Vivian’s sample card",
   "Пример карточки Vivian.": "Vivian’s sample card.",
+  "ВЫБЕРИ МОДУЛЬ": "CHOOSE A MODULE",
+  "ГАЛЕРЕЯ КОМАНД": "COMMAND GALLERY",
   "Нажми, чтобы увеличить ↗": "Click to enlarge ↗",
   "Карточка профиля Vivian": "Vivian’s profile card",
   "Карточка профиля": "Profile card",
@@ -532,7 +534,8 @@
   "Настоящие данные появятся здесь только после внедрения отдельного API, проверки владельца, прав доступа и настроек приватности.": "Real data will appear here only after a separate API, ownership checks, access controls and privacy settings are in place.",
   "Локальный пример · не связано с Discord": "Local sample · not connected to Discord"
 };
-  const czech = window.VivianCzech || {};
+  Object.assign(english, window.VivianPremiumEnglish || {});
+  const czech = { ...(window.VivianCzech || {}), ...(window.VivianPremiumCzech || {}) };
   const reverse = new Map(Object.entries(english).map(([ru, en]) => [en, ru]));
   const czechReverse = new Map();
   const ambiguousCzech = new Set();

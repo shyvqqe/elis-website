@@ -1,5 +1,5 @@
 window.VivianCzech = Object.freeze({
-  "ТВОЙ СЕРВЕР. ТВОИ ЛЮДИ. VIVIAN.": "TVŮJ SERVER. TVOJI LIDÉ. VIVIAN.",
+  "У СЕРВЕРА ЕСТЬ ХАРАКТЕР. VIVIAN.": "SERVER MÁ SVŮJ CHARAKTER. VIVIAN.",
   "У сервера": "Server",
   "есть характер.": "má svůj charakter.",
   "Vivian помогает поддерживать порядок, собирать людей в голосовых каналах и делать общение живее — прямо внутри Discord.": "Vivian pomáhá udržet pořádek, spojovat lidi ve hlasových kanálech a oživit konverzaci přímo na Discordu.",
@@ -315,6 +315,8 @@ window.VivianCzech = Object.freeze({
   "Карточка Vivian: сообщения, уровень и опыт": "Karta Vivian: zprávy, úroveň a zkušenosti",
   "Пример карточки Vivian": "Ukázka karty Vivian",
   "Пример карточки Vivian.": "Ukázka karty Vivian.",
+  "ВЫБЕРИ МОДУЛЬ": "VYBER MODUL",
+  "ГАЛЕРЕЯ КОМАНД": "PŘEHLED PŘÍKAZŮ",
   "Нажми, чтобы увеличить ↗": "Kliknutím zvětšíš ↗",
   "Карточка профиля Vivian": "Profilová karta Vivian",
   "Карточка профиля": "Profilová karta",

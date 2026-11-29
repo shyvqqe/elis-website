@@ -1,0 +1,11 @@
+{
+  "name": "vivian-site",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./tailwind.input.css -o ./vivian-premium.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
